@@ -1,0 +1,13 @@
+{
+  "sites": [
+    {"id": "central", "lan": "10.44.10.0/24", "gateway": "10.44.10.1", "clients": ["10.44.10.10"]},
+    {"id": "north", "lan": "10.44.20.0/24", "gateway": "10.44.20.1", "clients": ["10.44.20.10"]},
+    {"id": "west", "lan": "10.44.30.0/24", "gateway": "10.44.30.1", "clients": ["10.44.30.10"]}
+  ],
+  "links": [
+    {"sites": ["central", "north"], "subnet": "10.44.250.0/30",
+     "interfaces": {"central": "10.44.250.1", "north": "10.44.250.2"}},
+    {"sites": ["central", "west"], "subnet": "10.44.250.4/30",
+     "interfaces": {"central": "10.44.250.5", "west": "10.44.250.6"}}
+  ]
+}
